@@ -48,3 +48,30 @@ AI 重新整理
 根据反馈继续优化
     ↓
 用户确认满意
+
+主要功能
+- 收集用户需求和业务资料
+- 整理并标准化资料
+- 检查缺失、矛盾和表达不清内容
+- 生成修改话术模板
+- 支持模板修改和自然语言补充
+- 生成提示词、Skill、SOP 和知识库
+- 生成 HTML 交互测试页面
+- 收集测试反馈
+- 保存 Agent 版本和测试记录
+- 输出完整 Agent 交付包
+
+vibe-agent/
+├── README.md
+├── PROJECT_PLAN.md
+├── AGENT_WORKFLOW.md
+├── CHANGELOG.md
+├── .gitignore
+├── docs/
+├── skills/
+├── prompts/
+├── sops/
+├── knowledge-base/
+├── interactions/
+├── tests/
+└── src/

@@ -1,5 +1,5 @@
 
-# Vibe Agent 详细 Workflow
+# Vibe Agent Workflow
 
 > 版本：V1.0
 >
